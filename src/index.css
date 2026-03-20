@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@layer base {
+  .prose-slate {
+    @apply text-slate-800 leading-relaxed;
+  }
+  .prose-slate p {
+    @apply mb-3 last:mb-0;
+  }
+  .prose-slate ul, .prose-slate ol {
+    @apply ml-4 mb-3 space-y-1;
+  }
+  .prose-slate ul {
+    @apply list-disc;
+  }
+  .prose-slate ol {
+    @apply list-decimal;
+  }
+  .prose-slate a {
+    @apply text-indigo-600 hover:underline font-medium;
+  }
+  .prose-slate strong {
+    @apply font-bold text-slate-900;
+  }
+}
+
+/* Custom scrollbar for chat */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #e2e8f0;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #cbd5e1;
+}
